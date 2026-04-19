@@ -1,0 +1,11 @@
+# Core computer vision and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Machine learning and model inference
+tensorflow>=2.13.0
+mediapipe>=0.10.0
+
+# Windows-specific libraries for speech and COM
+pywin32>=306
+comtypes>=1.2.0
